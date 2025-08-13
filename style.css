@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.kind{
+    width: 1500px;
+}
+nav{
+    display: flex;
+    padding-left: 350px;
+    margin-top: 5px;
+    gap: 300px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.185);
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 2000;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    padding-top: 25px;
+    gap: 50px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+ ul a{
+    text-decoration: none;
+    color: rgb(8,31,137);   
+}
+
+.landpage{
+    padding-left: 350px;
+    padding-right: 350px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.landpage h1{
+    font-size: 64px;
+    font-weight: 700;
+    color: rgb(0,14,66);
+}
+
+button{
+    background-color: rgb(0,32,138);
+    width: 30%;
+    border: none;
+}
+
+.img-fluid img{
+    margin-top: -50px;
+    
+    width: 100%;
+}
+
+.mt-5{
+    padding-left: 350px;
+    font-weight:bold;
+    font-size: 42px;
+    color: rgb(5,7,84);
+}
+    
+    .div1 h1{
+        font-size: 22px;
+        font-weight: bold;
+        justify-content: space-between;
+    }
+
+    #college{
+        max-width:80%;
+        color:  rgb(5,7,84) ;
+        filter: grayscale(1);
+    }
+
+    #college1{
+        width: 330px;
+        color:  rgb(5,7,84) ;
+        filter: grayscale(1);
+    }
+
+    .section2{
+        display: flex;
+        padding-left: 350px;
+        padding-right: 350px;
+    
+    }
+
+
+
+    .section4{
+        padding-left: 350px;
+        padding-top: 150px  ;
+    }
+
+    .card{
+        border: none;
+        background-color: rgb(213,234,243);
+        width: 600px;
+        height: 700px;
+        gap: none   ;
+    }
+
+    .border1{
+        background-color: rgb(213,234,243);
+        width: 520px;
+        height: 750px;
+        border-radius: 20px;
+        padding-top: 50px;
+        padding-bottom: 70px    ;
+        box-shadow: 1rem 6rem 8rem rgb(255,238,235);
+        margin-bottom: 50px;
+
+    }
+
+    .border1 img{
+        max-width: 90%;
+        border-radius: 20px;
+        
+    }
+
+    .border1 p{
+        font-weight: lighter;
+        font-size: 15px;
+    }
+
+    .border1{
+        text-align:start;
+        padding-left: 60px;
+    }
+
+    .border1 a{
+        font-weight: lighter;
+        color: royalblue;
+    }
+
+    .my-5{
+        background-color:rgb(224,213,192);
+    }
+
+    .mx-1{
+        background-color: rgb(238,239,189);
+        border: 1px solid black;
+        margin-top: 50px;
+    }
+
+    .g-1{
+        background-color: rgb(223,213,232);
+        border: 1px solid black;
+        box-shadow: 10px 10px 10px solid yellow;
+
+    }
+
+     /* .section3{
+        padding-left: 10px;
+     } */
+
+    .section3 > div > div:nth-child(1){
+    }
+    .rrr{
+        position: relative;
+        left: 25rem;
+        top: -23.2rem;
+    }
+    .section5{
+        padding-left: 350px;
+        padding-top: 100px;
+       
+    }
+
+    .w{
+        max-width: 60%;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+
+    .section6{
+        background-image:url(./image/DSC_9054-scaled.jpg);
+        background-size: 1200px;
+        margin-bottom: 70px;
+        height: 500px;
+        margin-top: 80px;
+        padding-left: 900px;
+        padding-top: 80px;
+    }
+
+    .section6 button{
+        width: 15%;
+    }
+
+    .section7{
+        padding-left: 350px;
+    }
+
+
+    
